@@ -1,0 +1,278 @@
+[
+  {
+    "id": "attraction",
+    "name": "Přitažlivost a energie partnera",
+    "shortName": "Přitažlivost",
+    "icon": "Sparkles",
+    "summary": "U přitažlivosti nejde jen o pohlaví, ale především o energii, emoční naladění a styl druhého člověka — od zemitější maskulinní jiskry přes vyváženou flexibilitu až po jemnou femininní vřelost.",
+    "leftPole": {
+      "id": "masculine",
+      "label": "Maskulinní energie",
+      "shortLabel": "Maskulinní",
+      "colorHex": "#3B6E9C",
+      "description": "Přitažlivost k zemitější síle, rozhodnosti, pevné fyzické opoře a přímočarému mužnému vyzařování."
+    },
+    "rightPole": {
+      "id": "feminine",
+      "label": "Femininní energie",
+      "shortLabel": "Femininní",
+      "colorHex": "#AE3E60",
+      "description": "Přitažlivost k jemnosti, smyslné ladnosti, vnímavosti, hravé eleganci a hřejivému ženskému šarmu."
+    },
+    "bands": [
+      {
+        "id": "attraction-very-masculine",
+        "label": "Výrazně maskulinní",
+        "minScore": 81,
+        "maxScore": 100,
+        "comment": "Váš výsledek naznačuje velmi zřetelnou přitažlivost k maskulinní energii — tedy k pevné přítomnosti, zemitosti a sebejisté přímočarosti. Toto zaměření vám pomáhá rychle rozpoznat, jaké vyzařování ve vás probouzí jiskru. Otevřená komunikace o tom, které konkrétní rysy a gesta vás přitahují, dokáže vzájemnou chemii ještě více prohloubit."
+      },
+      {
+        "id": "attraction-masculine-leaning",
+        "label": "Spíše maskulinní",
+        "minScore": 61,
+        "maxScore": 80,
+        "comment": "Často vás oslovuje spíše maskulinní energie, pevná opora a klidná rozhodnost druhého člověka, přičemž si zachováváte prostor i pro jemnější odstíny osobnosti. Přitažlivost u vás bývá jasně čitelná, ale zůstává otevřená individuální chemii. Sdílení toho, co vás na protějšku zaujme, posiluje vzájemnou důvěru i autenticitu."
+      },
+      {
+        "id": "attraction-balanced",
+        "label": "Flexibilní / Vyvážená",
+        "minScore": 40,
+        "maxScore": 60,
+        "comment": "Vyvážené skóre na této ose může odrážet skutečnou otevřenost k maskulinní i femininní energii, stejně jako důraz na osobnost, vzájemné porozumění a lidské propojení nad rámec genderových projevů. Přitažlivost u vás pravděpodobně vzniká především z autenticity, hlasu, humoru a bezpečné atmosféry. Taková šíře vnímání přináší svobodu objevovat, co skutečně rezonuje právě s vámi."
+      },
+      {
+        "id": "attraction-feminine-leaning",
+        "label": "Spíše femininní",
+        "minScore": 20,
+        "maxScore": 39,
+        "comment": "Přirozeně vás přitahuje spíše femininní energie — hebkost, ladný pohyb, vnímavost a hřejivý půvab — s prostorem pro osobitou kombinaci různých kvalit. Oceňujete jemnější smyslové nuance a citlivé naladění v blízkém kontaktu. Když svému protějšku dáváte najevo, jakých detailů si všímáte, podporujete uvolněné a láskyplné sblížení."
+      },
+      {
+        "id": "attraction-very-feminine",
+        "label": "Výrazně femininní",
+        "minScore": 0,
+        "maxScore": 19,
+        "comment": "Váš profil ukazuje silnou a jasnou rezonanci s femininní energií, elegancí a jemným smyslovým vyzařováním. Přitažlivost u vás často rozkvétá skrze měkkost, něžný šarm a estetické vnímání přítomného okamžiku. Jasné vnímání vlastních preferencí v kombinaci s respektem k jedinečnosti druhého člověka vytváří krásný základ pro blízkost."
+      }
+    ]
+  },
+  {
+    "id": "drive",
+    "name": "Rytmus touhy a vzrušivosti",
+    "shortName": "Rytmus touhy",
+    "icon": "Flame",
+    "summary": "Intimní touha je spíše proměnlivý rytmus než pevná nálepka — podstatné je laskavé sladění se sebou i s vaším protějškem, ať už vás provází vysoký drive, nebo klidné a pozvolné tempo.",
+    "leftPole": {
+      "id": "high-drive",
+      "label": "Vysoký drive",
+      "shortLabel": "Vysoký drive",
+      "colorHex": "#B8422C",
+      "description": "Spontánní touha, rychlá reaktivita na smyslové či hravé podněty a přirozená chuť k častější fyzické blízkosti."
+    },
+    "rightPole": {
+      "id": "calm-rhythm",
+      "label": "Klidný rytmus",
+      "shortLabel": "Klidný rytmus",
+      "colorHex": "#297467",
+      "description": "Pozvolné naladění, citlivost na klidné prostředí a odpočatou mysl s důrazem na hloubku a kvalitu vybraných chvil."
+    },
+    "bands": [
+      {
+        "id": "drive-very-intense",
+        "label": "Velmi intenzivní",
+        "minScore": 81,
+        "maxScore": 100,
+        "comment": "Vaše intimní energie působí velmi živě a spontánně; touha se snadno probouzí v běžných situacích i skrze drobné podněty a přináší vám silný pocit vitality. V partnerské blízkosti je cenné citlivě vnímat momentální naladění a tempo druhého člověka. Otevřená domluva o frekvenci a vzájemném souhlasu umožňuje tuto energii sdílet s radostí a bez tlaku."
+      },
+      {
+        "id": "drive-elevated",
+        "label": "Zvýšený",
+        "minScore": 61,
+        "maxScore": 80,
+        "comment": "Máte přirozeně aktivní rytmus touhy a dokážete se poměrně rychle naladit na flirt, dotek nebo vzájemnou jiskru. Pravidelná fyzická blízkost pro vás bývá důležitým zdrojem vitality a dobré nálady. Vědomá komunikace o tom, kdy máte chuť se sblížit a co naopak potřebuje váš protějšek, pomáhá udržet společný soulad."
+      },
+      {
+        "id": "drive-moderate",
+        "label": "Střední / Proměnlivý",
+        "minScore": 40,
+        "maxScore": 60,
+        "comment": "Váš rytmus touhy je pružný a přirozeně se mění podle životního období, nálady, míry odpočinku i atmosféry ve vztahu. Dokážete si užít jak spontánní jiskru, tak delší období klidnější blízkosti bez zbytečného spěchu. Naslouchání vlastnímu tělu a průběžné ladění tempa s partnerem či partnerkou vám přináší dlouhodobou spokojenost."
+      },
+      {
+        "id": "drive-gradual",
+        "label": "Pozvolný",
+        "minScore": 20,
+        "maxScore": 39,
+        "comment": "Vaše touha nejkrásněji zraje v klidném tempu, kdy máte prostor zpomalit, odložit každodenní starosti a postupně se naladit na dotek i přítomnost druhého člověka. Tento vnímavý rytmus přináší hloubku, soustředění a plnější prožitek vybraných okamžiků. Dopřát si čas na předehru a jasně říct, co vám pomáhá uvolnit se, je pro vás tou nejlepší cestou."
+      },
+      {
+        "id": "drive-very-calm",
+        "label": "Velmi klidný",
+        "minScore": 0,
+        "maxScore": 19,
+        "comment": "Váš výsledek ukazuje velmi klidný, výběrový a kontextově vnímavý rytmus touhy, pro který jsou zásadní vnitřní pohoda, odpočinutá mysl a chráněné soukromí. Blízkost pro vás představuje vědomě zvolený okamžik spíše než každodenní potřebu, což je naprosto přirozený způsob prožívání. Upřímný rozhovor o vlastních hranicích a preferovaném tempu vytváří prostředí, kde se můžete cítit naplno uvolněně."
+      }
+    ]
+  },
+  {
+    "id": "dominance",
+    "name": "Dynamika vedení a odevzdání",
+    "shortName": "Vedení a odevzdání",
+    "icon": "Crown",
+    "summary": "Role vedení a odevzdání nejsou o hierarchii, ale o hravém plynutí energie založeném na bezpečí, důvěře a otevřené komunikaci — od sebejisté iniciativy přes flexibilní střídání až po důvěrné odevzdání.",
+    "leftPole": {
+      "id": "dominance",
+      "label": "Vedení / Dominance",
+      "shortLabel": "Vedení",
+      "colorHex": "#9E5C11",
+      "description": "Přirozená radost z iniciativy, vědomého udávání tempa a pozorného vedení společného intimního prožitku."
+    },
+    "rightPole": {
+      "id": "submission",
+      "label": "Odevzdání / Submise",
+      "shortLabel": "Odevzdání",
+      "colorHex": "#5B63A6",
+      "description": "Hluboké uvolnění při předání kontroly v bezpečném prostoru, důvěra v iniciativu protějšku a plné ponoření do vlastních vjemů."
+    },
+    "bands": [
+      {
+        "id": "dominance-leading",
+        "label": "Vůdčí (Dominantní)",
+        "minScore": 61,
+        "maxScore": 100,
+        "comment": "V intimní souhře vás přirozeně baví přebírat iniciativu, navrhovat směr a vědomě udávat tempo společného sblížení. Skutečně harmonické vedení stojí na citlivém vnímání reakcí druhého člověka, jasných dohodách a průběžném ověřování souhlasu. Když spojíte sebejistou iniciativu s laskavou pozorností k hranicím protějšku, vytváříte bezpečný a magnetický prostor."
+      },
+      {
+        "id": "dominance-flexible",
+        "label": "Flexibilní (Switch)",
+        "minScore": 40,
+        "maxScore": 60,
+        "comment": "Vaše dynamika je přirozeně pružná — podle nálady, energie a konkrétního propojení dokážete stejně přirozeně převzít vedení i s důvěrou následovat druhého člověka. Tato vzájemnost přináší do intimity živost, rovnováhu a bohatou rozmanitost prožitků. Krátké sladění předem nebo v průběhu chvíle vám umožní snadno zjistit, jaká role vám oběma v daný okamžik nejvíce sedí."
+      },
+      {
+        "id": "dominance-submissive",
+        "label": "Odevzdaný/á (Submisivní)",
+        "minScore": 0,
+        "maxScore": 39,
+        "comment": "Hluboké uvolnění u vás často přichází ve chvíli, kdy můžete s důvěrou předat iniciativu druhému člověku a plně se ponořit do vnímání vlastního těla. Vědomé odevzdání je aktivní volba postavená na vzájemném respektu, předem vyjasněných hranicích a plném souhlasu. Otevřené pojmenování toho, co vám přináší pocit jistoty, umožňuje prožívat tuto dynamiku s lehkostí a důvěrou."
+      }
+    ]
+  },
+  {
+    "id": "exploration",
+    "name": "Míra objevování a hranic",
+    "shortName": "Objevování a hranice",
+    "icon": "Compass",
+    "summary": "V míře objevování nejde o to, co je správně nebo špatně, ale o osobní zvídavost, hranice a svobodu volby — od hravého experimentování s novými podněty až po jistotu osvědčených rituálů.",
+    "leftPole": {
+      "id": "experimental",
+      "label": "Experimentální / Objevitelský",
+      "shortLabel": "Objevitelský",
+      "colorHex": "#854D92",
+      "description": "Zvídavost, tvořivost a chuť v atmosféře jasného souhlasu objevovat nové podněty, prostředí i hravé scénáře."
+    },
+    "rightPole": {
+      "id": "traditional",
+      "label": "Tradiční / Ukotvený",
+      "shortLabel": "Ukotvený",
+      "colorHex": "#2E7D5B",
+      "description": "Jistota, autentičnost a hluboké potěšení z osvědčených doteků, známých společných rituálů a přirozené intimity."
+    },
+    "bands": [
+      {
+        "id": "exploration-bold",
+        "label": "Odvážný objevitel",
+        "minScore": 81,
+        "maxScore": 100,
+        "comment": "V intimitě vás silně inspiruje rozmanitost, tvořivost a chuť posouvat vlastní obzory skrze nové podněty, fantazie či proměnlivá prostředí. Vaše zvídavost dokáže do blízkosti vnést svěžest a neotřelou energii. Nejlépe se rozvíjí tehdy, když nové nápady představujete po malých krocích, s důrazem na nadšený souhlas a bezpečné hranice obou stran."
+      },
+      {
+        "id": "exploration-curious",
+        "label": "Hravě zvídavý",
+        "minScore": 61,
+        "maxScore": 80,
+        "comment": "Máte živou představivost a otevřenost k novým nápadům, které dokáží příjemně oživit blízkost, aniž byste ztráceli cit pro přirozenost. Baví vás obměňovat atmosféru a hravě zkoušet, co funguje právě vám dvěma. Vědomé sdílení přání mimo ložnici v klidné chvíli usnadňuje společné objevování bez zbytečné nejistoty."
+      },
+      {
+        "id": "exploration-balanced",
+        "label": "Vyvážený",
+        "minScore": 40,
+        "maxScore": 60,
+        "comment": "Přirozeně spojujete radost z důvěrně známých rituálů s občasnou chutí vyzkoušet něco nového. Jistota vám dává pevnou půdu pod nohama a lehká obměna udržuje intimitu živou a inspirativní. Díky této rovnováze se obvykle dobře domluvíte jak s dobrodružněji laděným, tak s klidnějším protějškem."
+      },
+      {
+        "id": "exploration-classic",
+        "label": "Klasický",
+        "minScore": 20,
+        "maxScore": 39,
+        "comment": "Největší pohodu a hloubku prožíváte v osvědčených a přirozených formách blízkosti, kde se můžete plně soustředit na vzájemnou přítomnost. Známý rytmus a srozumitelné doteky vám umožňují uvolnit se bez zbytečného rozptylování. Vaše preference stability je cennou kvalitou, kterou stojí za to laskavě a sebejistě komunikovat."
+      },
+      {
+        "id": "exploration-anchored",
+        "label": "Pevně ukotvený",
+        "minScore": 0,
+        "maxScore": 19,
+        "comment": "Jasná předvídatelnost, důvěrně známé společné rituály a přirozená jednoduchost jsou pro vás pevným zdrojem jistoty i hlubokého uspokojení. Díky tomu, že dobře znáte své hranice i potřeby, dokážete v blízkosti prožívat autentický klid a souznění. Otevřená domluva o tom, co je pro vás příjemné a kde jsou vaše hranice, chrání vaši pohodu i vzájemnou důvěru."
+      }
+    ]
+  },
+  {
+    "id": "affection",
+    "name": "Emoční propojení a prožitek",
+    "shortName": "Emoční propojení",
+    "icon": "HeartHandshake",
+    "summary": "Citová blízkost a smyslová vášeň se přirozeně doplňují; tato osa ukazuje, z jaké energie v intimitě obvykle vycházíte — zda z hlubokého vztahového pouta, nebo z bezprostřední tělesné rozkoše.",
+    "leftPole": {
+      "id": "relational",
+      "label": "Vztahovost",
+      "shortLabel": "Vztahovost",
+      "colorHex": "#B84357",
+      "description": "Citové bezpečí, láska, každodenní něha a hluboká vzájemná oddanost jako přirozený základ intimního sblížení."
+    },
+    "rightPole": {
+      "id": "hedonistic",
+      "label": "Požitkářství / Hedonismus",
+      "shortLabel": "Požitkářství",
+      "colorHex": "#2A7288",
+      "description": "Radost ze smyslového přítomného okamžiku, spontánní fyzické jiskry a tělesné rozkoše vychutnávané s lehkostí."
+    },
+    "bands": [
+      {
+        "id": "affection-exclusive",
+        "label": "Výhradně vztahový",
+        "minScore": 81,
+        "maxScore": 100,
+        "comment": "Citové bezpečí, hluboká důvěra a upřímné partnerské pouto pro vás tvoří nezastupitelný základ intimity. Blízkost vnímáte jako projev sounáležitosti a vzájemné péče, ve kterém se tělesné i emoční prožívání přirozeně prolínají. Jasné sdílení vaší potřeby důvěry a emočního napojení pomáhá vytvářet vztahy, ve kterých se můžete naplno otevřít."
+      },
+      {
+        "id": "affection-emotional",
+        "label": "Emočně orientovaný",
+        "minScore": 61,
+        "maxScore": 80,
+        "comment": "Pro plný prožitek blízkosti je pro vás velmi důležitá laskavost, vnímavost k pocitům a živý citový kontakt. Tělesná přitažlivost u vás nejvíce rozkvétá tehdy, když cítíte vzájemnou náklonnost a respekt i mimo intimní chvíle. Péče o každodenní drobné projevy blízkosti přirozeně posiluje vaši chuť i spokojenost."
+      },
+      {
+        "id": "affection-balanced",
+        "label": "Vyvážený",
+        "minScore": 40,
+        "maxScore": 60,
+        "comment": "Dokážete naplno ocenit jak hluboké citové propojení, tak čistou radost ze smyslů a spontánní tělesné jiskry. Podle životní situace a konkrétního vztahu vnímáte oba rozměry jako přirozenou součást intimity. Upřímná komunikace o vzájemných očekáváních vám pomáhá sladit citovou hloubku i hravou lehkost."
+      },
+      {
+        "id": "affection-open",
+        "label": "Otevřený prožitkům",
+        "minScore": 20,
+        "maxScore": 39,
+        "comment": "S lehkostí dokážete vychutnat přítomný okamžik, fyzickou chemii a radost ze smyslového sblížení, aniž by muselo vše stát na dlouhém předchozím budování. Oceňujete bezprostřednost, hravost a upřímné potěšení z tělesného kontaktu. Přehledná a ohleduplná komunikace o očekáváních a hranicích dává těmto zážitkům čistotu a vzájemný respekt."
+      },
+      {
+        "id": "affection-hedonist",
+        "label": "Smyslový hedonista",
+        "minScore": 0,
+        "maxScore": 19,
+        "comment": "Vaše prožívání intimity vyniká schopností naplno se ponořit do smyslů, bezprostřední vášně a tělesné radosti tady a teď. Tělesnou chemii vnímáte jako samostatnou, hodnotnou a radostnou součást lidského života. Transparentní dohoda o souhlasu, hranicích a tom, co od setkání obě strany čekají, proměňuje tuto otevřenost v naplňující a respektující zkušenost."
+      }
+    ]
+  }
+]

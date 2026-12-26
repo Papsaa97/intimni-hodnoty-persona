@@ -1,0 +1,221 @@
+@import "tailwindcss";
+
+@theme static {
+  /* Typography — 100% Lato Sans-Serif (BlossomUp PDF D-02; bundled locally latin + latin-ext) */
+  --font-sans: "Lato", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* BlossomUp PDF Pure Canvas & Flat Shadowless Pastel Surfaces (D-01, D-04, D-05) */
+  --color-canvas: #FFFFFF;
+  --color-surface: #FFFFFF;
+  --color-surface-hero: #F9E9E3;        /* Persona Hero Card (exact PDF) */
+  --color-surface-warm: #F9E9E3;        /* Backward-compatible alias */
+  --color-surface-mint: #D6ECE4;        /* Report Banner, Values Chart Card, Priorities Outer Card */
+  --color-surface-mint-inner: #C9E4DA;  /* Priorities Nested Bullet Box */
+  --color-surface-mint-strong: #E6F3EE; /* Active Pill / Subtle Mint Badge */
+  --color-pill-active: #E6F3EE;         /* Active Tab / "Vaše pásmo" Pill */
+  --color-surface-blush: #FBF1EE;       /* Deep Dive Odd Axis Cards (1, 3, 5) */
+  --color-surface-rose: #FDF4F5;        /* Deep Dive Even Axis Cards (2, 4) */
+  --color-surface-nested: #FCF7F5;      /* Deep Dive Nested Band Card */
+  --color-surface-challenges: #FBF1EC;  /* Potential Challenges Card */
+  --color-surface-footer: #FAF0EC;      /* Full-Bleed Footer */
+
+  /* BlossomUp Borders & Hairlines */
+  --color-border-mint: #C2D9D4;         /* 1px border on #C9E4DA Priorities inner box */
+  --color-border-nested: #E2D0C9;       /* 1px border on #FCF7F5 Deep Dive inner band card */
+  --color-border-warm: #F2D6CE;         /* Subtle warm border for Landing/Quiz/Challenges cards */
+  --color-border-subtle: #E6E6E6;       /* Hairline footer/header dividers */
+
+  /* BlossomUp Brand Trust, Calm CTA & Controls (D-07) */
+  --color-brand: #0B784E;               /* Calm brand green: 5.51:1 vs #FFF, 4.92:1 vs #FAF0EC */
+  --color-brand-dark: #086F42;          /* CTA hover & dark pill text: 6.24:1 vs #FFF */
+  --color-brand-muted: #4D8078;         /* Decorative accents only */
+  --color-cta: #0B784E;
+  --color-cta-hover: #086F42;
+  --color-fab-sage: #67AA90;            /* Floating back-to-top FAB (pair with #072638 icon = 5.75:1 AA) */
+  --color-petal-peach: #EDB6A3;         /* BlossomMark & SVG editorial peach accent */
+  --color-dot-active: #0B784E;          /* Active carousel dot */
+  --color-dot-inactive: #C7D3D0;        /* Inactive carousel dot */
+
+  /* BlossomUp Navy-Slate & Neutral Ink Hierarchy (D-03) */
+  --color-ink: #072638;                 /* Primary headings & body: 15.63:1 vs #FFF */
+  --color-ink-banner: #1C3D4A;          /* Banner title & anchor nav: 9.35:1 vs #D6ECE4 */
+  --color-ink-body: #2D2D2D;            /* Nested card & paragraph copy: 12.96:1 vs #FCF7F5 */
+  --color-ink-muted: #595959;           /* Muted captions & footer copy: 6.25:1 vs #FAF0EC */
+
+  /* Preserved M1 5-Axis WCAG-AA Pole Tokens (100% synced with axes.json) */
+  --color-axis-attraction-left: #3B6E9C;
+  --color-axis-attraction-right: #AE3E60;
+  --color-axis-drive-left: #B8422C;
+  --color-axis-drive-right: #297467;
+  --color-axis-dominance-left: #9E5C11;
+  --color-axis-dominance-right: #5B63A6;
+  --color-axis-exploration-left: #854D92;
+  --color-axis-exploration-right: #2E7D5B;
+  --color-axis-affection-left: #B84357;
+  --color-axis-affection-right: #2A7288;
+
+  /* Framed-Pastel Bipolar Bar Tokens (D-08): Pastel Fill (WCAG AAA >= 8.83:1 vs #072638) + Saturated Border/Tile (>= 5.00:1 vs #FFF) */
+  --color-bar-attraction-left-fill: #ADD6FF;
+  --color-bar-attraction-left-border: #3B6E9C;
+  --color-bar-attraction-right-fill: #FFADB0;
+  --color-bar-attraction-right-border: #AE3E60;
+
+  --color-bar-drive-left-fill: #FFD6AD;
+  --color-bar-drive-left-border: #B8422C;
+  --color-bar-drive-right-fill: #ACE5DC;
+  --color-bar-drive-right-border: #297467;
+
+  --color-bar-dominance-left-fill: #FCE1A6;
+  --color-bar-dominance-left-border: #9E5C11;
+  --color-bar-dominance-right-fill: #C9D4FA;
+  --color-bar-dominance-right-border: #5B63A6;
+
+  --color-bar-exploration-left-fill: #DECFF7;
+  --color-bar-exploration-left-border: #854D92;
+  --color-bar-exploration-right-fill: #BFE8D4;
+  --color-bar-exploration-right-border: #2E7D5B;
+
+  --color-bar-affection-left-fill: #F9B8C8;
+  --color-bar-affection-left-border: #B84357;
+  --color-bar-affection-right-fill: #B3E2EE;
+  --color-bar-affection-right-border: #2A7288;
+
+  /* Elevation — Flat Report Cards (D-06); reserve elevation ONLY for Modal & Back-to-Top FAB */
+  --shadow-elevated: 0 10px 30px 0 rgba(7, 38, 56, 0.14);
+  --shadow-fab: 0 4px 14px 0 rgba(7, 38, 56, 0.18);
+}
+
+@layer base {
+  html {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-canvas);
+    color: var(--color-ink-body);
+    line-height: 1.6;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-sans);
+    font-weight: 700;
+    color: var(--color-ink);
+    line-height: 1.25;
+    letter-spacing: -0.015em;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-brand-dark);
+    outline-offset: 2px;
+  }
+}
+
+#persona-hero,
+#values-summary,
+#deep-dive-section,
+#priorities-section,
+#challenges-section,
+#insights-section,
+#report-disclaimer {
+  scroll-margin-top: 72px;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Screen vs. print helper utilities */
+.print-only {
+  display: none;
+}
+
+.print-avoid-break {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+@page {
+  size: A4 portrait;
+  margin: 12mm 12mm 14mm 12mm;
+}
+
+@media print {
+  *,
+  *::before,
+  *::after {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    color-adjust: exact !important;
+  }
+
+  html,
+  body {
+    background-color: #FFFFFF !important;
+    color: #072638 !important;
+    font-family: var(--font-sans) !important;
+    font-size: 10pt;
+    line-height: 1.45;
+    overflow: visible !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-avoid-break {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  .print-break-before {
+    break-before: page !important;
+    page-break-before: always !important;
+  }
+
+  h1,
+  h2,
+  h3 {
+    break-after: avoid !important;
+    page-break-after: avoid !important;
+  }
+
+  #values-summary > p {
+    break-after: avoid !important;
+    page-break-after: avoid !important;
+  }
+
+  #values-summary {
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+
+  .shadow-elevated,
+  .shadow-fab {
+    box-shadow: none !important;
+  }
+}

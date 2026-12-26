@@ -1,0 +1,322 @@
+[
+  {
+    "id": "q01",
+    "order": 1,
+    "axis": "drive",
+    "targetPole": "left",
+    "direction": 1,
+    "text": "Během běžného dne mě často a spontánně provázejí živé erotické představy."
+  },
+  {
+    "id": "q02",
+    "order": 2,
+    "axis": "affection",
+    "targetPole": "right",
+    "direction": -1,
+    "text": "Čistou tělesnou chemii a smyslovou rozkoš si dokážu naplno vychutnat samu o sobě."
+  },
+  {
+    "id": "q03",
+    "order": 3,
+    "axis": "attraction",
+    "targetPole": "left",
+    "direction": 1,
+    "text": "V intimní přitažlivosti mě výrazně láká mužná energie a zemitá síla druhého člověka."
+  },
+  {
+    "id": "q04",
+    "order": 4,
+    "axis": "dominance",
+    "targetPole": "right",
+    "direction": -1,
+    "text": "Při intimitě se s důvěrou nechávám vést a přenechávám hlavní iniciativu druhému člověku."
+  },
+  {
+    "id": "q05",
+    "order": 5,
+    "axis": "exploration",
+    "targetPole": "left",
+    "direction": 1,
+    "text": "V intimním životě mě nadšeně láká zkoušet nové postupy, prostředí a svěží nápady."
+  },
+  {
+    "id": "q06",
+    "order": 6,
+    "axis": "affection",
+    "targetPole": "left",
+    "direction": 1,
+    "text": "Hluboká vzájemná důvěra a citové bezpečí tvoří hlavní základ mého intimního otevření."
+  },
+  {
+    "id": "q07",
+    "order": 7,
+    "axis": "exploration",
+    "targetPole": "right",
+    "direction": -1,
+    "text": "V intimitě dávám přednost osvědčeným způsobům blízkosti, u kterých dobře znám svůj prožitek."
+  },
+  {
+    "id": "q08",
+    "order": 8,
+    "axis": "drive",
+    "targetPole": "right",
+    "direction": -1,
+    "text": "V intimitě mi vyhovuje pozvolné naladění a klidné tempo, při kterém touha pomalu zraje."
+  },
+  {
+    "id": "q09",
+    "order": 9,
+    "axis": "dominance",
+    "targetPole": "left",
+    "direction": 1,
+    "text": "V intimních chvílích přirozeně přebírám iniciativu a udávám společné tempo."
+  },
+  {
+    "id": "q10",
+    "order": 10,
+    "axis": "attraction",
+    "targetPole": "right",
+    "direction": -1,
+    "text": "Při prvním jiskření mě okamžitě oslovuje ženská energie a přirozená smyslná ladnost."
+  },
+  {
+    "id": "q11",
+    "order": 11,
+    "axis": "exploration",
+    "targetPole": "right",
+    "direction": -1,
+    "text": "Známé společné rituály a stálost doteků mi v milování přinášejí hluboký klid i radost."
+  },
+  {
+    "id": "q12",
+    "order": 12,
+    "axis": "attraction",
+    "targetPole": "left",
+    "direction": 1,
+    "text": "Pevná fyzická opora a stabilní mužný postoj v blízkosti výrazně umocňují mou touhu."
+  },
+  {
+    "id": "q13",
+    "order": 13,
+    "axis": "affection",
+    "targetPole": "left",
+    "direction": 1,
+    "text": "Skutečné naplnění v intimitě prožívám především tam, kde cítím upřímnou lásku a silné citové pouto."
+  },
+  {
+    "id": "q14",
+    "order": 14,
+    "axis": "drive",
+    "targetPole": "right",
+    "direction": -1,
+    "text": "K probuzení mé intimní touhy je pro mě zásadní odpočinutá mysl a úplný klid od starostí."
+  },
+  {
+    "id": "q15",
+    "order": 15,
+    "axis": "dominance",
+    "targetPole": "left",
+    "direction": 1,
+    "text": "Přináší mi potěšení aktivně vést druhého člověka a navrhovat směr našeho sblížení."
+  },
+  {
+    "id": "q16",
+    "order": 16,
+    "axis": "attraction",
+    "targetPole": "right",
+    "direction": -1,
+    "text": "Jemné rysy, měkký hlas a půvabné ženské vyzařování ve mně probouzejí touhu."
+  },
+  {
+    "id": "q17",
+    "order": 17,
+    "axis": "drive",
+    "targetPole": "left",
+    "direction": 1,
+    "text": "Při lehkém flirtu či pohledu na přitažlivého člověka ve mně rychle vzplane vzrušení."
+  },
+  {
+    "id": "q18",
+    "order": 18,
+    "axis": "dominance",
+    "targetPole": "right",
+    "direction": -1,
+    "text": "Když druhý člověk sebejistě určuje tempo, dokážu se naplno uvolnit a oddat prožitku."
+  },
+  {
+    "id": "q19",
+    "order": 19,
+    "axis": "affection",
+    "targetPole": "right",
+    "direction": -1,
+    "text": "Spontánní fyzická jiskra a přitažlivost přítomného okamžiku pro mě představují silný zdroj rozkoše."
+  },
+  {
+    "id": "q20",
+    "order": 20,
+    "axis": "exploration",
+    "targetPole": "left",
+    "direction": 1,
+    "text": "Hravé přenášení fantazií a proměnlivých rolí do reality mě přirozeně nabíjí energií."
+  },
+  {
+    "id": "q21",
+    "order": 21,
+    "axis": "dominance",
+    "targetPole": "right",
+    "direction": -1,
+    "text": "Vyhovuje mi, když partner nebo partnerka udává směr našeho sblížení a já jej následuji."
+  },
+  {
+    "id": "q22",
+    "order": 22,
+    "axis": "exploration",
+    "targetPole": "left",
+    "direction": 1,
+    "text": "Při jasném souhlasu s chutí objevuji originální smyslové podněty a rozšiřuji vlastní obzory."
+  },
+  {
+    "id": "q23",
+    "order": 23,
+    "axis": "attraction",
+    "targetPole": "right",
+    "direction": -1,
+    "text": "V blízkém kontaktu mě okouzluje hebkost, lehkost pohybu a něžný ženský šarm."
+  },
+  {
+    "id": "q24",
+    "order": 24,
+    "axis": "affection",
+    "targetPole": "left",
+    "direction": 1,
+    "text": "Každodenní něha, laskavost a vnímavost k mým pocitům jsou pro mě klíčem k intimnímu sblížení."
+  },
+  {
+    "id": "q25",
+    "order": 25,
+    "axis": "drive",
+    "targetPole": "left",
+    "direction": 1,
+    "text": "Častá fyzická intimita mi dodává vitalitu a přirozeně patří k mému každodennímu rytmu."
+  },
+  {
+    "id": "q26",
+    "order": 26,
+    "axis": "exploration",
+    "targetPole": "right",
+    "direction": -1,
+    "text": "Klasické a přirozené formy intimity mi nabízejí vše potřebné k plnému uspokojení."
+  },
+  {
+    "id": "q27",
+    "order": 27,
+    "axis": "dominance",
+    "targetPole": "left",
+    "direction": 1,
+    "text": "Při blízkosti mě baví držet pevné vedení a mít dění vědomě ve vlastních rukou."
+  },
+  {
+    "id": "q28",
+    "order": 28,
+    "axis": "drive",
+    "targetPole": "right",
+    "direction": -1,
+    "text": "Před častou a rychlou intimitou dávám přednost pozvolným chvílím s delším odstupem."
+  },
+  {
+    "id": "q29",
+    "order": 29,
+    "axis": "attraction",
+    "targetPole": "left",
+    "direction": 1,
+    "text": "Smyslově mě oslovuje hlubší hlas, výrazné rysy a přímočará mužná jiskra."
+  },
+  {
+    "id": "q30",
+    "order": 30,
+    "axis": "affection",
+    "targetPole": "right",
+    "direction": -1,
+    "text": "V intimitě oceňuji především tělesné prožitky, bezprostřední vášeň a hravou radost ze smyslů."
+  },
+  {
+    "id": "q31",
+    "order": 31,
+    "axis": "drive",
+    "targetPole": "left",
+    "direction": 1,
+    "text": "Už letmý smyslný dotek či hravý náznak ve mně dokáže okamžitě zažehnout touhu."
+  },
+  {
+    "id": "q32",
+    "order": 32,
+    "axis": "dominance",
+    "targetPole": "right",
+    "direction": -1,
+    "text": "V blízkém kontaktu mě uvolňuje předat kontrolu druhému člověku a plně vnímat vlastní tělo."
+  },
+  {
+    "id": "q33",
+    "order": 33,
+    "axis": "affection",
+    "targetPole": "left",
+    "direction": 1,
+    "text": "Milování vnímám především jako projev oddanosti a sounáležitosti v dlouhodobém partnerském vztahu."
+  },
+  {
+    "id": "q34",
+    "order": 34,
+    "axis": "exploration",
+    "targetPole": "left",
+    "direction": 1,
+    "text": "Rozmanitost a tvůrčí změna v intimitě pro mě představují silný zdroj vzrušení."
+  },
+  {
+    "id": "q35",
+    "order": 35,
+    "axis": "attraction",
+    "targetPole": "right",
+    "direction": -1,
+    "text": "Na druhém člověku mě silně přitahuje hravá elegance a hřejivé ženské kouzlo."
+  },
+  {
+    "id": "q36",
+    "order": 36,
+    "axis": "affection",
+    "targetPole": "right",
+    "direction": -1,
+    "text": "Když mezi námi přeskočí jasná jiskra, s lehkostí se otevírám fyzické blízkosti už na začátku poznávání."
+  },
+  {
+    "id": "q37",
+    "order": 37,
+    "axis": "attraction",
+    "targetPole": "left",
+    "direction": 1,
+    "text": "U protějšku mě přitahuje lehce drsný šarm a sebejisté mužské vyzařování."
+  },
+  {
+    "id": "q38",
+    "order": 38,
+    "axis": "exploration",
+    "targetPole": "right",
+    "direction": -1,
+    "text": "Když vím, co mě v blízkosti čeká, cítím větší jistotu a hlouběji si chvíle užívám."
+  },
+  {
+    "id": "q39",
+    "order": 39,
+    "axis": "dominance",
+    "targetPole": "left",
+    "direction": 1,
+    "text": "Silně mě vzrušuje určovat další krok a sledovat, jak se protějšek s důvěrou uvolňuje."
+  },
+  {
+    "id": "q40",
+    "order": 40,
+    "axis": "drive",
+    "targetPole": "right",
+    "direction": -1,
+    "text": "Tiché soukromí a chráněné prostředí v plném klidu jsou pro mou chuť k blízkosti klíčové."
+  }
+]
